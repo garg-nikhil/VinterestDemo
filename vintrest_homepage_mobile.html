@@ -1,0 +1,486 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vintrest Creative Design House — Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#F8F5EF',
+        'on-surface': '#27252B',
+        'on-surface-variant': '#48464C',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DC',
+        'surface-container-coral': '#FFEDE9',
+        'surface-container-purple': '#F6EDFF',
+        'surface-container-sage': '#D5FADE',
+        'surface-container-mustard': '#FFF0C8',
+        'warm-cream': '#F8F5EF',
+        'charcoal': '#27252B',
+        'on-charcoal': '#F8F5EF',
+        'coral': '#F16B50',
+        'on-coral': '#27252B',
+        'coral-deep': '#CA4F36',
+        'on-coral-deep': '#060606',
+        'mustard': '#E8C547',
+        'on-mustard': '#27252B',
+        'sage': '#799B83',
+        'on-sage': '#27252B',
+        'sage-deep': '#2E4D39',
+        'on-sage-deep': '#FFFFFF',
+        'purple': '#7561A8',
+        'on-purple': '#FFFFFF',
+        'outline': '#79767D',
+        'outline-variant': '#CAC5CD',
+        'white': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-md': '72px',
+        'section-lg': '96px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['16px', { lineHeight: '25px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-mustard selection:text-on-mustard">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- COMPACT STICKY MOBILE HEADER -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+      <div class="px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <a href="#hero" class="flex items-center gap-gutter-sm shrink-0">
+          <svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="16" height="16" rx="4" fill="#F16B50" stroke="#27252B" stroke-width="2"></rect>
+            <circle cx="25" cy="11" r="8" fill="#E8C547" stroke="#27252B" stroke-width="2"></circle>
+            <path d="M6 22C6 22 14 32 18 32C22 32 30 22 30 22" stroke="#7561A8" stroke-width="3.5" stroke-linecap="round"></path>
+            <circle cx="18" cy="24" r="3.5" fill="#799B83"></circle>
+          </svg>
+          <span class="font-headline text-title-md tracking-tight text-on-surface" data-design-text-token="title-md">VINTREST</span>
+        </a>
+
+        <div class="flex items-center gap-gutter-xs">
+          <a href="https://wa.me/917223931133" aria-label="WhatsApp shortcut" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-sage text-on-sage border border-charcoal font-label text-label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-sm">WhatsApp</span>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface text-on-surface border border-charcoal">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Drawer -->
+      <nav id="mobile-menu" hidden aria-label="Mobile navigation" class="px-page-margin pb-gutter-lg pt-gutter-sm border-t border-outline-variant bg-surface-container-low flex flex-col gap-gutter-sm">
+        <a href="#hero" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Home</a>
+        <a href="#founder" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">About</a>
+        <a href="#digital-studio" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Digital Design</a>
+        <a href="#handmade-studio" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Handmade Art</a>
+        <a href="#workshops" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Workshops</a>
+        <a href="#portfolio" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Portfolio</a>
+        <a href="#contact" class="py-gutter-xs font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Contact</a>
+        <a href="#contact" class="mt-gutter-xs inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-coral text-on-coral font-label text-label-lg border border-charcoal" data-design-text-token="label-lg">
+          Let&#39;s Create Together
+        </a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 1 — HERO (MOBILE) -->
+      <section id="hero" class="px-page-margin pt-gutter-lg pb-section-sm border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-xs self-start px-gutter-md py-gutter-xs rounded-full bg-surface-container-mustard border border-charcoal">
+            <span class="material-symbols-outlined text-body-sm text-on-mustard" aria-hidden="true">public</span>
+            <span class="font-label text-label-sm text-on-mustard" data-design-text-token="label-sm">Nagpur, India • Worldwide</span>
+          </div>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl-mobile" class="font-display text-display-xl-mobile text-on-surface text-balance">
+            Big Ideas. Creative Minds. No Boundaries.
+          </h1>
+
+          <p class="font-headline text-title-lg text-purple" data-design-text-token="title-lg">
+            Where Digital Creativity Meets Handmade Art.
+          </p>
+
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            From digital experiences for businesses worldwide to handcrafted creations and inspiring art experiences, we bring imagination to life through design, technology and creativity.
+          </p>
+
+          <!-- Prominent Mobile CTAs -->
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-coral text-on-coral font-label text-label-lg border border-charcoal">
+              <span data-design-text-token="label-lg">Explore Our Work</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+            </a>
+            <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-surface text-on-surface font-label text-label-lg border border-charcoal">
+              <span data-design-text-token="label-lg">Start a Project</span>
+            </a>
+          </div>
+
+          <!-- Carefully Cropped Asymmetric Mobile Visual Collage -->
+          <div class="relative mt-gutter-md grid grid-cols-12 gap-gutter-sm items-end">
+            <figure class="col-span-7 bg-white rounded-lg border border-charcoal p-gutter-xs">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3QJILC9INvsW2Q0RQcwUYDXK3uPdLTLLf1566x-BplGLv77hfzdg7hCBUKmW3EB2ldJDJsCnfmGecyEZp330sI9NFMYe4uQPQ2aKosN7l6NNzMmPXUfvDw6KB0MckG6xdMYidXlsfD1yvGMvSHn_8Ox1sKU3Mvp7fGGXl2Q4z0fPOh9EMShjw91BTzj6HJtD9Oc9mg9P0TtW41-T_MGziZsflr7OeEhxkMUUF1R3IWvZly32ULdZ79Q" alt="Modern website and UI design mockup" class="w-full h-44 object-cover rounded-sm">
+              <figcaption class="pt-gutter-xs px-gutter-xs font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Digital UI/UX</figcaption>
+            </figure>
+            <figure class="col-span-5 bg-white rounded-lg border border-charcoal p-gutter-xs">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDngjBNQ3z9pQHUAEjsdAG8g56rIqg_QO8Su8-kBrXDca11U_rcvJebuF_VOvHDhPhB1iKJLfwB0nATbJXmC1_11NpTOvjkfE4omMdjkywhrV9KCpqF5Z8y1UC1IKIX32DEVn3U9I4Z0eJKGeiH73HoU3KIdnFwmpqZfT6bJp87D1qXS8ciry7rEil0yEVOBT3TwE2iCU8Mbm4bTlns67xBZrDcwJlw20O9t0XLf7z3DnUXv28UHcvZsRWJ" alt="Handmade texture art painting" class="w-full h-52 object-cover rounded-sm">
+              <figcaption class="pt-gutter-xs px-gutter-xs font-label text-label-sm text-on-surface" data-design-text-token="label-sm">Texture Art</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 — INTRODUCTION & TWO DIVISIONS -->
+      <section id="divisions" class="px-page-margin py-section-sm bg-surface-container-low border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+              One Creative House. Endless Possibilities.
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              At Vintrest, creativity goes beyond boundaries and mediums. We bring together digital expertise and handmade artistic expression to create meaningful experiences, memorable brands and unique creations.
+            </p>
+          </div>
+
+          <!-- Digital Creative Studio -->
+          <article id="digital-studio" class="bg-white rounded-lg border border-charcoal p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="self-start px-gutter-md py-gutter-xs rounded-full bg-surface-container-coral text-on-coral border border-charcoal font-label text-label-sm" data-design-text-token="label-sm">
+              Digital Creative Studio
+            </span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmYtxywpEPjcVINyLRX_L25G6-pKj5frao0MDsHCv0ZdEe6Db1mUQQUd4KoFCUp3RLnYGfreZwzVmXFfP4AgbOcoIlxITM3b6qBcRjwT_i4zx1TOpH2XcGmYgsyPJurMEFgracEStfmdkGpEO9idOfsDRez598Sy7EUE2KiEASdiiunA2MrCz9gstdAgxQa9kfk4Eo4GnLzJkWjW3bDGEMgk9HHPjWE1rZp7j5Vd27DqAeP6aRMAqupiUyfZoJoiFphw" alt="Digital design showcase on laptop and mobile" class="w-full h-44 object-cover rounded-md border border-outline-variant">
+            <h3 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Designing the Digital World.
+            </h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              Thoughtful digital experiences, memorable identities and impactful visual communication for ambitious businesses worldwide.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">UI/UX Design</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Website Design</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Branding</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Graphic Design</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Social Media</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Content</span>
+            </div>
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-coral text-on-coral font-label text-label-md border border-charcoal">
+              <span data-design-text-token="label-md">Explore Digital Design</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <!-- Handmade Art Studio -->
+          <article id="handmade-studio" class="bg-white rounded-lg border border-charcoal p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="self-start px-gutter-md py-gutter-xs rounded-full bg-surface-container-sage text-on-sage border border-charcoal font-label text-label-sm" data-design-text-token="label-sm">
+              Handmade Art Studio
+            </span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAIkiJrgW3_febMCM1Cm7cF9eL4lz7YSE7MMqXhY6FtM9O5Fgwn5sML6bcT4c_3Ff4_vnVRkhCUBwQ3gzZDyX4O3Aablx6FKidLe8C5wxMKGXCglsrtZ0DD378qiv08LRlg0m9lsROTgvbMar9ZvmKog7TOdrtHUJEDXX4aLzki8BfA3r3CUDXt1to89jgQzhrYvbUiVth_aMK0HWTiPrhhn6KfWvxAenQiCTYpWt8t_aGxTXmFAp50Z925tyWH6AEC8EQ" alt="Handmade Russian sculpture floral relief and texture art" class="w-full h-44 object-cover rounded-md border border-outline-variant">
+            <h3 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Art That Makes You Feel.
+            </h3>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+              From expressive texture art to personalised handmade creations, we transform artistic imagination into pieces that tell a story.
+            </p>
+            <div class="flex flex-wrap gap-gutter-xs">
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Texture Art</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Canvas Paintings</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Custom Artwork</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Handmade Gifts</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Home Décor</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-low border border-outline-variant font-label text-label-sm" data-design-text-token="label-sm">Russian Sculpture Art</span>
+            </div>
+            <a href="#portfolio" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-sage text-on-sage font-label text-label-md border border-charcoal">
+              <span data-design-text-token="label-md">Explore Handmade Art</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 3 — TOUCH-FRIENDLY PORTFOLIO GALLERY -->
+      <section id="portfolio" class="py-section-sm bg-surface border-b border-outline-variant">
+        <div class="px-page-margin flex flex-col gap-gutter-sm mb-gutter-md">
+          <span class="font-label text-label-sm text-purple uppercase tracking-wider" data-design-text-token="label-sm">Featured Portfolio</span>
+          <h2 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Made With Imagination. Crafted With Purpose.
+          </h2>
+        </div>
+
+        <!-- Horizontal Swipeable Touch Gallery -->
+        <div class="flex gap-gutter-md overflow-x-auto px-page-margin pb-gutter-md snap-x snap-mandatory">
+          <article class="snap-start shrink-0 w-72 bg-white rounded-lg border border-charcoal overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmThQD6a46LM-uCY06JK0AUiLg_7cgFhMUYcmL4Dxibm4Hzbn8NDJxANIkDbOJDr_VicToksJAnEDwuzht9ydgB216YN0RroXZl_th19E7D7pzAmyz9NLiKSg3wAyF6r80NZ2189klx4yEAqG5kx7TXVyo5Pknceu7reSXHFARDXQVUczkswBG8vEFaboEqfW8VunFJ8-azDdS-Jmiut__GW6IFwbtpuUvWjksRP_z4XFilpt1Ea6pWqZ0" alt="Original abstract canvas painting" class="w-full h-56 object-cover">
+            <div class="p-gutter-md">
+              <span class="font-label text-label-sm text-sage-deep" data-design-text-token="label-sm">Canvas Paintings</span>
+              <h3 class="font-headline text-title-md text-on-surface mt-gutter-xs" data-design-text-token="title-md">Layered Chromatic Study</h3>
+            </div>
+          </article>
+          <article class="snap-start shrink-0 w-72 bg-white rounded-lg border border-charcoal overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA3QJILC9INvsW2Q0RQcwUYDXK3uPdLTLLf1566x-BplGLv77hfzdg7hCBUKmW3EB2ldJDJsCnfmGecyEZp330sI9NFMYe4uQPQ2aKosN7l6NNzMmPXUfvDw6KB0MckG6xdMYidXlsfD1yvGMvSHn_8Ox1sKU3Mvp7fGGXl2Q4z0fPOh9EMShjw91BTzj6HJtD9Oc9mg9P0TtW41-T_MGziZsflr7OeEhxkMUUF1R3IWvZly32ULdZ79Q" alt="Website and UI/UX design" class="w-full h-56 object-cover">
+            <div class="p-gutter-md">
+              <span class="font-label text-label-sm text-purple" data-design-text-token="label-sm">Website &amp; UI/UX</span>
+              <h3 class="font-headline text-title-md text-on-surface mt-gutter-xs" data-design-text-token="title-md">Digital Product Experience</h3>
+            </div>
+          </article>
+          <article class="snap-start shrink-0 w-72 bg-white rounded-lg border border-charcoal overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5zbMvgfCeHfTalFev-ZPX4R3QkA2zznCcrSOzaf6BP0V5yL_xt24zQ8EB4_j9o2hQ2XaDmDYQM7CoiZc4sgEABKjdtuEDirxsG3-czLDfGV2oZvqIognk6DzPtlBbbVKpU71uyB2bmYjyZCMTsNS0sdL-ns0fr9vnPOrxCvkSDxG8WPW0RMU6SkB790Yw_rbxIfzJiBnRa3bzaK1Fnf25SP3cHyXAuxElAO-6wUEQ8SupAyRDc17kGzd8htA" alt="Brand identity stationery" class="w-full h-56 object-cover">
+            <div class="p-gutter-md">
+              <span class="font-label text-label-sm text-purple" data-design-text-token="label-sm">Branding &amp; Graphic</span>
+              <h3 class="font-headline text-title-md text-on-surface mt-gutter-xs" data-design-text-token="title-md">Tactile Brand System</h3>
+            </div>
+          </article>
+        </div>
+
+        <div class="px-page-margin pt-gutter-xs">
+          <a href="#contact" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-charcoal text-on-charcoal font-label text-label-md">
+            <span data-design-text-token="label-md">View All Creative Work</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 4 — GLOBAL COLLABORATION -->
+      <section id="global" class="px-page-margin py-section-sm bg-charcoal text-on-charcoal">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="self-start px-gutter-md py-gutter-xs rounded-full bg-purple text-on-purple font-label text-label-sm uppercase" data-design-text-token="label-sm">Global Collaboration</span>
+          <h2 class="font-headline text-display-lg-mobile text-on-charcoal text-balance" data-design-text-token="display-lg-mobile">
+            Thoughtfully Designed in India. Created for the World.
+          </h2>
+          <p class="font-body text-body-md text-outline-variant text-pretty" data-design-text-token="body-md">
+            Great ideas have no geographical boundaries. We collaborate remotely with startups, entrepreneurs and businesses to bring digital ideas to life.
+          </p>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <div class="p-gutter-md rounded-md border border-outline">
+              <p class="font-title text-title-md text-mustard" data-design-text-token="title-md">Remote Collaboration</p>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline">
+              <p class="font-title text-title-md text-coral" data-design-text-token="title-md">International Enquiries</p>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline">
+              <p class="font-title text-title-md text-sage" data-design-text-token="title-md">Flexible Partnerships</p>
+            </div>
+            <div class="p-gutter-md rounded-md border border-outline">
+              <p class="font-title text-title-md text-on-charcoal" data-design-text-token="title-md">Digital-First Delivery</p>
+            </div>
+          </div>
+          <a href="#contact" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-mustard text-on-mustard font-label text-label-lg">
+            <span data-design-text-token="label-lg">Start a Global Project</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 5 — FOUNDER -->
+      <section id="founder" class="px-page-margin py-section-sm bg-surface border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="font-label text-label-sm text-purple uppercase tracking-wider" data-design-text-token="label-sm">Meet the Founder</span>
+          <h2 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Meet the Creative Mind Behind Vintrest.
+          </h2>
+          <figure class="bg-white rounded-lg border border-charcoal p-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8CIF4pZ33CrkeMpXlwIGZrNp7UQQcOh6hzbEkRyGy6iDJH7LftlZ24I4E1nVhTGKDJ4xlYef8B9oiIK6t5Ye96wzPCwsNrUOunlhYLHRhQxcgJN9kGUQ_-FW9l9vlTyH0nblHPMqU9rNQDmXy5JQb090jAIraQb1TWuQbX0vU5zRJIpJCVWhwunLtPurpzDMAS1c4BFzh_JZVXBihAweps6npKODO-5FNwnrkgxn2bPaSRYmunDB95u0wCcW_pwvw" alt="Ruchi Gupta, Founder of Vintrest" class="w-full h-72 object-cover rounded-sm">
+            <figcaption class="p-gutter-sm flex items-center justify-between">
+              <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Ruchi Gupta</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-purple font-label text-label-sm" data-design-text-token="label-sm">~11 Years UI/UX</span>
+            </figcaption>
+          </figure>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            With approximately 11 years of experience in the IT industry as a Product UI/UX Designer and a passion for artistic expression, Ruchi founded Vintrest to bring together digital innovation and handmade creativity.
+          </p>
+          <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-purple text-on-purple font-label text-label-lg">
+            <span data-design-text-token="label-lg">Our Story</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 6 — WORKSHOPS -->
+      <section id="workshops" class="px-page-margin py-section-sm bg-surface-container-mustard border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="self-start px-gutter-md py-gutter-xs rounded-full bg-white border border-charcoal font-label text-label-sm" data-design-text-token="label-sm">Nagpur Studio • Prior Booking Required</span>
+          <h2 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Less Scrolling. More Creating.
+          </h2>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCV934cdel0mEjNKGh1AVxMZyV769IRsP8tZXDuS_00Fs8svgQP9qi7Wcj-NBL4pb9IEFjkl0YOaKFfd6Uz-m4TbKGeg0fd_LkZf4H7GRJGLr6djnxc2uBUdzrpAivCYMdhNsbC1SYOD1tHKPNEw7veoLpYeIFmKv0dFb8lcYOIolh-ZVnCQtmzDMpSbQUBV7mbu4hjct626O98_0i7gToUahr3WAcBa26cNotHeEWmTOs4TK1wScMES_e9Rvyy-trL" alt="Vintrest art workshop in Nagpur" class="w-full h-48 object-cover rounded-lg border border-charcoal">
+          <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+            Join us at our creative studio in Nagpur for Texture Art Workshops, Sip &amp; Paint, Beginner Art Sessions, Private Workshops, Group Activities and Corporate Workshops.
+          </p>
+          <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-charcoal text-on-charcoal font-label text-label-lg">
+            <span data-design-text-token="label-lg">Explore Workshops</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 7 — WHY VINTREST -->
+      <section id="why-vintrest" class="px-page-margin py-section-sm bg-surface border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Different Mediums. One Creative Vision.
+          </h2>
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">~11 Years Digital Expertise &amp; Global Collaboration</h3>
+              <p class="font-body text-body-sm text-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Senior Product UI/UX depth combined with seamless remote delivery worldwide.</p>
+            </div>
+            <div class="p-gutter-md rounded-lg bg-surface-container-low border border-outline-variant">
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Personalised Solutions &amp; Attention to Detail</h3>
+              <p class="font-body text-body-sm text-on-surface-variant mt-gutter-xs" data-design-text-token="body-sm">Bespoke digital systems and original handmade creations crafted with care.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8 — TESTIMONIALS -->
+      <section id="testimonials" class="px-page-margin py-section-sm bg-surface-container-purple border-b border-outline-variant">
+        <div class="flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+            Good Things Are Better When Shared.
+          </h2>
+          <div class="bg-white rounded-lg border border-charcoal p-gutter-lg flex flex-col gap-gutter-sm">
+            <p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+              &#34;[Genuine Google Review Placeholder — Verified client or workshop participant review.]&#34;
+            </p>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Verified Client (Placeholder)</span>
+              <span class="px-gutter-sm py-gutter-xs rounded-full bg-surface-container-coral font-label text-label-sm" data-design-text-token="label-sm">UI/UX &amp; Art</span>
+            </div>
+          </div>
+          <a href="#google-reviews" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-white text-on-surface border border-charcoal font-label text-label-md">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">reviews</span>
+            <span data-design-text-token="label-md">Read Google Reviews</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- SECTION 9 — FINAL CTA -->
+      <section id="contact" class="px-page-margin py-section-sm bg-coral text-on-coral">
+        <div class="flex flex-col gap-gutter-md text-center">
+          <h2 class="font-headline text-display-lg-mobile text-on-coral text-balance" data-design-text-token="display-lg-mobile">
+            Have Something Creative in Mind?
+          </h2>
+          <p class="font-body text-body-md text-on-coral" data-design-text-token="body-md">
+            Let&#39;s turn your ideas into something extraordinary.
+          </p>
+          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+            <a href="https://wa.me/917223931133?text=Digital%20Project" class="px-gutter-lg py-gutter-md rounded-full bg-charcoal text-on-charcoal font-label text-label-lg" data-design-text-token="label-lg">Discuss a Digital Project</a>
+            <a href="https://wa.me/917223931133?text=Personal%20Creation" class="px-gutter-lg py-gutter-md rounded-full bg-mustard text-on-mustard border border-charcoal font-label text-label-lg" data-design-text-token="label-lg">Create Something Personal</a>
+            <a href="https://wa.me/917223931133?text=Join%20Workshop" class="px-gutter-lg py-gutter-md rounded-full bg-white text-on-surface border border-charcoal font-label text-label-lg" data-design-text-token="label-lg">Join a Workshop</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SECTION 10 — FOOTER -->
+    <footer class="bg-charcoal text-on-charcoal px-page-margin py-section-sm">
+      <div class="flex flex-col gap-gutter-lg">
+        <div>
+          <p class="font-headline text-title-lg text-on-charcoal" data-design-text-token="title-lg">Vintrest Creative Design House</p>
+          <p class="font-body text-body-sm text-outline-variant mt-gutter-xs" data-design-text-token="body-sm">Where Digital Creativity Meets Handmade Art.</p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs font-body text-body-sm text-outline-variant">
+          <p class="text-on-charcoal tabular-nums" data-design-text-token="body-sm">Phone: 072239 31133</p>
+          <p data-design-text-token="body-sm">Block No. 12, Mangalwari Complex 2, Sadar, Nagpur, Maharashtra 440001</p>
+          <p data-design-text-token="body-sm">Mon–Sat: 11 AM–7 PM (closing time to be confirmed) • Sun: By appointment</p>
+        </div>
+        <div class="flex flex-wrap gap-gutter-xs">
+          <a href="https://wa.me/917223931133" class="px-gutter-sm py-gutter-xs rounded-full border border-outline font-label text-label-sm text-on-charcoal">WhatsApp</a>
+          <a href="#email-placeholder" class="px-gutter-sm py-gutter-xs rounded-full border border-outline font-label text-label-sm text-on-charcoal">Email</a>
+          <a href="#instagram-placeholder" class="px-gutter-sm py-gutter-xs rounded-full border border-outline font-label text-label-sm text-on-charcoal">Instagram</a>
+          <a href="#maps-placeholder" class="px-gutter-sm py-gutter-xs rounded-full border border-outline font-label text-label-sm text-on-charcoal">Google Maps</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-menu-toggle');
+      const menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', () => {
+          const isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
